@@ -9,6 +9,10 @@ This end-to-end data analytics project investigates customer churn within the ba
 The project analyzes 10,000 banking customer records across France, Germany and Spain using SQL Server and Power BI. It demonstrates data cleaning, ETL, exploratory data analysis, statistical analysis, feature engineering, DAX calculations and interactive dashboard development.
 
 The analysis is designed to support data-driven decision-making and help banking institutions identify customer segments that may benefit from targeted retention initiatives.
+<img width="1672" height="941" alt="Banking Churn Executive Dashboard" src="https://github.com/user-attachments/assets/a5cddb45-96df-4f92-9278-d31fe33a2538" />
+<img width="1672" height="941" alt="Banking Customer Churn Dashboard" src="https://github.com/user-attachments/assets/68c324ba-495f-4d41-86d9-374c4c3e9688" />
+<img width="1672" height="941" alt="Banking Customer Churn Risk Dashboard (1)" src="https://github.com/user-attachments/assets/71b41ae3-87b3-4981-b7ef-94665f2d98d0" />
+
 
 ## 2. Business Problem
 
