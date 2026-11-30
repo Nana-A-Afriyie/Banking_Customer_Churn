@@ -1,3 +1,7 @@
+[Churn_Modelling.csv](https://github.com/user-attachments/files/35633175/Churn_Modelling.csv)
+
+[Banking_customer_churn_Analysis.csv](https://github.com/user-attachments/files/35633117/Banking_customer_churn_Analysis.csv)
+[banking_customer_chun_queries.sql](https://github.com/user-attachments/files/35633108/banking_customer_chun_queries.sql)
 # Banking_Customer_Churn
 Analyzed 10,000 banking customer records using SQL Server and Power BI to identify churn patterns and retention opportunities. Performed ETL, data cleaning, statistical analysis, customer segmentation and DAX calculations. Developed three interactive dashboards to assess customer behavior, financial exposure and recommend retention strategies.     
 # Banking Customer Churn & Retention Analysis
@@ -503,7 +507,9 @@ The findings highlight geographical location, customer age, membership activity 
 
 By combining data preparation, statistical analysis, customer segmentation, financial analysis and interactive dashboards, this project demonstrates how data analytics can support customer retention strategies and informed business decision-making.
 
-## Author
+Data Source
+   |
+Kaggle, Banking Churn modeling
 
 **Data Analyst | SQL | Excel | Power BI | DAX | ETL | Statistical Analysis**
 
