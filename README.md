@@ -190,6 +190,10 @@ SQL queries were developed to investigate customer behavior, identify churn patt
 - Regional churn benchmarking.
 - Customer retention prioritization.
 
+- Root Cause Analysis
+
+The analysis identified product ownership, customer age, geographical location and membership inactivity as key factors associated with elevated customer churn. Potential underlying causes include service dissatisfaction, excessive banking fees, inadequate customer engagement and competitive pressures. Further investigation using customer feedback, complaint records and transactional data is recommended to validate these hypotheses.
+
 ## 11. Power BI and DAX Calculations
 
 Power BI was used to transform analytical findings into interactive business intelligence dashboards.
